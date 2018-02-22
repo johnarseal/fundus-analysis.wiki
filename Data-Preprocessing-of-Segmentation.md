@@ -10,3 +10,4 @@ But then we still do the masking to eliminate noise in the black background and 
 From the training log we can see the performance improved for 1%~2%, and the converging rate also increase.  
 The final resulting images are marked as mpe, abbreviation for (mask-poly-elimination)  
 A sample image is provided below  
+![](https://github.com/johnarseal/fundus-analysis/raw/master/23_training.tif)
