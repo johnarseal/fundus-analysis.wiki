@@ -6,5 +6,5 @@ Then, Mainly tried 2 data pre-processing methods, they are
 
 There is no clear clear improvement.
 
-Then we do the mask using the mask image and border elimination(blur the border).
+Then we do the mask using the mask image and border elimination(blur the border).  
 The final resulting images are marked as mpe, abbreviation for (mask-poly-elimination)
