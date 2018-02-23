@@ -11,3 +11,5 @@ From the training log we can see the performance improved for 1%~2%, and the con
 The final resulting images are marked as mpe, abbreviation for (mask-poly-elimination)  
 A sample image is shown below  
 ![training sample](https://github.com/johnarseal/fundus-analysis/blob/master/23_training.png)
+
+After Segmentation, we remove small segments whose area is smaller than 1% of the total segment area
