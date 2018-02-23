@@ -1,4 +1,4 @@
-Detecting center line using a naive raster-scan fashion. The code is in center_line.py  
+Detecting center line using a naive raster-scan fashion. The code is in center_line.py (both 4-connect and 8-connect definition of internal pixels can be found, currently we are using 8-connect)  
 
 we make a statistics of 20 test images about their resulting center line points.  
 There are 389 centerline segments(8-connect) per images.  
